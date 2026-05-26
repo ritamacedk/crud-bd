@@ -1,0 +1,8 @@
+CREATE DATABASE filmes;
+
+USE filmes;
+
+CREATE TABLE filmes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100)
+);
